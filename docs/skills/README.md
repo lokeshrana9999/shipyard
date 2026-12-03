@@ -16,6 +16,7 @@ One page per skill, generated from its `SKILL.md`.
 | [live-verify](live-verify.md) | you or the agent | `[what to verify \| the claims] [api \| browser \| claims]` |
 | [pr-description](pr-description.md) | you |  |
 | [pr-review](pr-review.md) | you | `[base-branch \| pull-request] \| mine` |
+| [reframe](reframe.md) | you |  |
 | [runner-creation](runner-creation.md) | you or the agent | `[job name] [create \| harden]` |
 | [ship](ship.md) | you or the agent | `[stage \| all]` |
 | [skill-auditor](skill-auditor.md) | you or the agent | `[skill-file-or-dir] [report-path]` |

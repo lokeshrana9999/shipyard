@@ -20,6 +20,7 @@
 | `build-workflow` | Runs several stages as one multi-agent run, with capped fix loops and a separate verifier. You start it. |
 | `flow-diagram` | Draws flowcharts, sequence, and state diagrams in Mermaid or ASCII, whichever the destination renders, for plans, PR descriptions, issues, and docs. |
 | `skill-auditor` | Audits `SKILL.md` files and writes a scored report with concrete fixes. |
+| `reframe` | Teaches the expert terms for what you're building, borrows terms from neighboring fields, and rewrites your description with them. Adapted from [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/main/pstack) `/reframe` (MIT). You start it. |
 
 "You start it" means the skill sets `disable-model-invocation`, so Claude won't run it on its own; run it as `/shipyard-delivery:<skill>`.
 

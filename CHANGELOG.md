@@ -4,6 +4,10 @@ Notable changes to the shipyard pack, in the [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+
+- `reframe`, user-started: teaches 8 to 12 ranked expert terms for what you're building (each with a checked link), borrows terms from 2 or 3 neighboring fields, names what you didn't mention, and rewrites your description. Copied from `/reframe` in Lauren Tan's pstack (https://github.com/cursor/plugins/tree/main/pstack, MIT); the MIT notice ships in `skills/reframe/LICENSE` and provenance is in `docs/sources/reframe.md`. Shipyard added a settings file, a no-web fallback, and optional file output. One eval case.
+
 ## [0.4.1] - 2026-11-14
 
 Orchestration fixes from a study of 228 of the owner's agent sessions: each agent's model comes from one config file, briefs are checked by a script before dispatch, and build runs keep the agents that share files across tasks while their cache is warm.
