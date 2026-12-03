@@ -91,6 +91,7 @@ The stage-to-skill table, the routing rules, each skill's handoff, and how `pr-r
 | `build-workflow` | several at once | Runs several stages as one multi-agent run, with capped fix loops and a separate verifier | you only |
 | `flow-diagram` | any written artifact: plans, PR descriptions, issues, docs | Draws flowcharts, sequence, and state diagrams in the syntax the destination renders, reusing the plan's diagram when it's the same flow | you or the agent |
 | `skill-auditor` | any | Audits `SKILL.md` files and writes a scored report with fixes | you or the agent |
+| `reframe` | before plan, when you can't name what you're building | Teaches 8 to 12 expert terms for your problem with checked links, borrows terms from neighboring fields, and rewrites your description with them; adapted from Lauren Tan's pstack (MIT) | you only |
 
 "You only" means the skill sets `disable-model-invocation`, so Claude Code won't start it on its own; run it as `/shipyard-delivery:<skill>`. In other agents, ask for it by name ("run pr-review against main"); Codex also takes `$<skill>` and Cursor `/<skill>`. Arguments for each skill are in [docs/skills/](docs/skills/README.md).
 
