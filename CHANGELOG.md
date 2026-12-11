@@ -4,9 +4,20 @@ Notable changes to the shipyard pack, in the [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-12
+
+First part of the test-contract plan, from a week in which tests took 8.7 h of 33.4 h of agent tool time: short per-project test commands backed by a unit map, and one machine-wide test gate so runs from different projects take turns.
+
 ### Added
 
+- `docs/test-commands.md`: the spec for a project's three test commands (`changed`, `all`, one unit by name), the unit map in `.claude/shipyard/tests.json`, the 180 s unit budget, what a command prints, the test gate (1 heavy slot with 4 workers, 2 light slots with 1, an exclusive localhost port per slot, settings in `~/.claude/shipyard/gate.json`) and exit codes (64, 75, 76, 78).
+- `skills/test-setup/references/test.py`: the Python reference implementation, standard library only. The `test-setup` skill itself comes later. Fixture tests: `python tests/test-setup/run.py` (25 cases); the plan's literal checks: `python tests/test-setup/evidence.py`.
+- Glossary: unit, unit map, contract, unit budget, test gate, heavy slot, light slot.
 - `reframe`, user-started: teaches 8 to 12 ranked expert terms for what you're building (each with a checked link), borrows terms from 2 or 3 neighboring fields, names what you didn't mention, and rewrites your description. Copied from `/reframe` in Lauren Tan's pstack (https://github.com/cursor/plugins/tree/main/pstack, MIT); the MIT notice ships in `skills/reframe/LICENSE` and provenance is in `docs/sources/reframe.md`. Shipyard added a settings file, a no-web fallback, and optional file output. One eval case.
+
+### Changed
+
+- `build-workflow` brief template: a child that ran tests reports each run (command, exit code, counts, failing tests, log path, commit and uncommitted paths), and the parent, verifiers and reviewers take that result instead of running the tests again, unless covered code changed since.
 
 ## [0.4.1] - 2026-11-14
 
