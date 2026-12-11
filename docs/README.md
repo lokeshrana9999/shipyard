@@ -10,6 +10,7 @@ These pages cover how the pipeline runs, how to install it outside Claude Code, 
 | [models.md](models.md) | you want to set which model each agent role runs on, or see why build runs keep some agents across tasks |
 | [skills/](skills/README.md) | you need one skill's arguments, who starts it, its settings file, or its handoff |
 | [evals.md](evals.md) | you're changing a skill and need to run or write its evals |
+| [test-commands.md](test-commands.md) | you're giving a project its test commands, or need the fields of `tests.json` and `gate.json`, the unit budget, or the exit codes |
 
 Outside this folder:
 

@@ -45,6 +45,7 @@ Continues: <the first brief's file name without .md, only on a continuation>
 ## Report
 - First action: write your working folder (the output of `pwd`) as the first line of `<absolute path>/<report file>`.
 - When done, write the rest of that file with: what changed (paths), what was verified and how (the command and its output), questions, needs-you items, and what was not done. The parent accepts nothing until that file exists at that path.
+- If you ran tests, report each run: the exact command, exit code, tests run and failed, each failing test's name, the log path, and the commit it ran on (`git rev-parse HEAD`) with any uncommitted paths. Your parent reads this instead of running them again.
 - A handback refused once (the parent doesn't answer, the channel rejects it) means: write the report file and stop; don't retry the handback.
 - Finish in one turn: block on your wait tool until the work is done or the budget is spent; never end a turn with "waiting" or "will check back".
 - Wall-clock budget: <n> minutes (default 60; the settings can change it). Past it, write the report with what is real and stop.
@@ -65,3 +66,4 @@ Continues: <the first brief's file name without .md, only on a continuation>
 - **Keep the children on disk.** Each child in flight gets one line in the status file (briefs.md "Beacon"): its name, its brief path, its report path, started or not. A compaction that loses the chat keeps the file.
 - **No reply to interim notices.** A child's progress message gets no answer; only its report file does. Replying costs a turn and changes nothing.
 - **Accept against the file.** When the report exists, read it, then verify its claims the way the run verifies anything: the goal verifier for a plan entry, live-verify for a behavior claim, the diff for "changed". A claim the parent can't verify goes into the run report as a gap, not as done.
+- **Don't rerun a child's tests.** A test result holds for the code it ran on. When the report gives the run (command, exit code, counts, commit, uncommitted paths) and nothing those tests cover changed since, the parent takes the result as reported. It runs them again only when code changed after that run, the report lacks those fields, or the result contradicts other evidence, and then it says which. Verifiers and reviewers read the result too; their job is the goal and the diff, not a second test run. The week of 2026-12-04 had 237 test runs with no edit since the previous run.

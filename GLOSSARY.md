@@ -51,3 +51,31 @@ _Avoid_: dangerous change, destructive change
 **Gate**:
 A point in a skill where the agent stops, shows what it is about to do, and waits for the user to choose.
 _Avoid_: checkpoint, approval step
+
+**Unit**:
+A group of a project's tests that runs with one command and is selected or skipped as a whole: in a Python project a test module with its recorded dependencies, in a JavaScript workspace one package.
+_Avoid_: test group, shard, bucket
+
+**Unit map**:
+The list of a project's units in `.claude/shipyard/tests.json`: each unit's name, the code it covers, its command, and its last measured seconds.
+_Avoid_: test index, test manifest
+
+**Contract**:
+A project's committed `.claude/shipyard/tests.json`, the unit map plus the settings its test commands read; a project without one has no test commands yet.
+_Avoid_: test config, tests file
+
+**Unit budget**:
+The 180 s a unit may take when run alone by name on a quiet machine. It binds each unit, never a whole `changed` or `all` run.
+_Avoid_: time limit, test timeout
+
+**Test gate**:
+The machine-wide queue every project's test commands pass through, so runs from different projects and worktrees take turns; its settings are in `~/.claude/shipyard/gate.json`. Not the same as a gate in a skill.
+_Avoid_: test lock, test queue, semaphore
+
+**Heavy slot**:
+The test gate's one slot for a run predicted to take over 180 s; its holder runs with 4 workers.
+_Avoid_: full slot, big slot
+
+**Light slot**:
+One of the test gate's two slots for a run predicted to take 180 s or less; its holder runs with 1 worker.
+_Avoid_: fast slot, small slot
