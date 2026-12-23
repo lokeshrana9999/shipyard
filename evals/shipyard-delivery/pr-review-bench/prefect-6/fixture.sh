@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Qodo PR-Review-Bench https://github.com/agentic-review-benchmarks/prefect/pull/6 (MIT, see ../README.md).
+# Qodo PR-Review-Bench https://github.com/agentic-review-benchmarks/prefect/pull/6 (Apache-2.0, see ../LICENSES/).
 set -e
 cat > branch.diff <<'QODO_BENCH_DIFF_END'
 diff --git a/src/prefect/deployments/__init__.py b/src/prefect/deployments/__init__.py

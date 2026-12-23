@@ -1,8 +1,9 @@
 # pr-review-bench
 
-Real-code cases for `pr-review`, taken from
+Real-code cases for `pr-review`: 12 injected-bug pull requests from
 [Qodo PR-Review-Bench](https://huggingface.co/datasets/Qodo/PR-Review-Bench)
-(`git_code_review_bench_100_w_open_prs.jsonl`). Tag: `pr-review-bench`.
+(`git_code_review_bench_100_w_open_prs.jsonl`) and 4 clean upstream pull
+requests picked by hand. Tag: `pr-review-bench`.
 
 ```sh
 PATH="/c/Program Files/Git/bin:$PATH" claude plugin eval plugins/shipyard-delivery --tag pr-review-bench \
@@ -11,25 +12,26 @@ PATH="/c/Program Files/Git/bin:$PATH" claude plugin eval plugins/shipyard-delive
 
 ## License and attribution
 
-The benchmark dataset is MIT-licensed, by Qodo. Its PRs live in the
-`agentic-review-benchmarks` GitHub org and are copies of upstream PRs with bugs
-injected. Each `fixture.sh` vendors one PR's diff, so the code in it stays under
-its upstream project's license. Only repos with permissive licenses were used;
+The benchmark dataset is by Qodo, whose dataset card marks it MIT; it publishes
+no license file of its own. Its PRs live in the `agentic-review-benchmarks`
+GitHub org and are copies of upstream PRs that were modified by injecting bugs.
+The clean cases are upstream PRs and aren't part of Qodo's dataset. Each
+`fixture.sh` vendors one PR's diff, so the code in it stays under its upstream
+project's license, not this repo's. Only repos with permissive licenses were used;
 cal.com (AGPL), dify (modified Apache with extra conditions), firefox-ios
 (MPL-2.0), and redis (RSAL/SSPL/AGPL) were skipped.
 
-| Cases | Upstream | License | Copyright notice |
+| Cases | Upstream | License text | Copyright notice |
 |---|---|---|---|
-| `ghost-*`, `clean-ghost-*` | TryGhost/Ghost | MIT | Copyright (c) 2013-2026 Ghost Foundation |
-| `aspnetcore-*`, `clean-aspnetcore-*` | dotnet/aspnetcore | MIT | Copyright (c) .NET Foundation and Contributors |
-| `prefect-*`, `clean-prefect-*` | PrefectHQ/prefect | Apache-2.0 | Copyright 2019- Prefect Technologies, Inc. |
-| `tauri-*`, `clean-tauri-*` | tauri-apps/tauri | MIT or Apache-2.0 | Copyright (c) 2017 - Present Tauri Apps Contributors |
+| `ghost-*`, `clean-ghost-*` | TryGhost/Ghost | [MIT](LICENSES/Ghost-MIT.txt) | Copyright (c) 2013-2026 Ghost Foundation |
+| `aspnetcore-*`, `clean-aspnetcore-*` | dotnet/aspnetcore | [MIT](LICENSES/aspnetcore-MIT.txt) | Copyright (c) .NET Foundation and Contributors |
+| `prefect-*`, `clean-prefect-*` | PrefectHQ/prefect | [Apache-2.0](LICENSES/prefect-Apache-2.0.txt) | Copyright 2019- Prefect Technologies, Inc. |
+| `tauri-*`, `clean-tauri-*` | tauri-apps/tauri | [MIT](LICENSES/tauri-MIT.txt) or [Apache-2.0](LICENSES/tauri-Apache-2.0.txt) | Copyright (c) 2017 - Present Tauri Apps Contributors |
 
-Each license and notice was read from the upstream repo's license file on its
-default branch (`LICENSE`, `LICENSE.txt`, `LICENSE-MIT`) on 2026-09-29. The full
-license texts are in those files; the MIT ones require keeping the notice above
-with the copied code, and Apache-2.0 requires keeping the license and any
-`NOTICE` file.
+[LICENSES/](LICENSES/) holds the full texts, copied unchanged from each upstream
+default branch on 2026-12-24. Keep them with the copied code: MIT requires its
+copyright and permission notice, and Apache-2.0 requires a copy of the license.
+Neither Prefect nor tauri had a `NOTICE` file at the repo root on that date.
 
 The raw downloads (answer key and `.diff` files) sit in `evals/data/qodo/`, which
 is git-ignored.

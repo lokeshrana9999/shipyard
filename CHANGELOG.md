@@ -4,6 +4,10 @@ Notable changes to the shipyard pack, in the [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Fixed
+
+- `pr-review-bench`: ships the full upstream license texts for the code it copies from Ghost, aspnetcore, Prefect and tauri in `LICENSES/`, names the right license in every fixture, and credits only the 12 injected-bug cases to Qodo.
+
 ## [0.4.2] - 2026-12-12
 
 First part of the test-contract plan, from a week in which tests took 8.7 h of 33.4 h of agent tool time: short per-project test commands backed by a unit map, and one machine-wide test gate so runs from different projects take turns.
@@ -103,7 +107,7 @@ The pipeline becomes a factory with gates at both ends: a plan stage that interv
 - Published as a public repo. Install tested in Claude Code (marketplace) and Codex (`npx skills add ... -g` plus the Codex agent files).
 - `concern-reviewer` agent: maps the review catalog onto one slice of the diff, then reviews each mapped concern.
 - `pr-review` ships `scope.sh`, which writes the diff and its added lines, and `references/workflow.js`, the runnable pipeline.
-- `pr-review-bench` evals: 12 pull requests with injected bugs and 4 clean ones from Qodo PR-Review-Bench, with upstream license notices.
+- `pr-review-bench` evals: 12 pull requests with injected bugs from Qodo PR-Review-Bench and 4 clean upstream pull requests picked by hand, with upstream license notices.
 - `docs/`: pipeline, installing in other agents, helper agents, evals, and one generated page per skill.
 - `scripts/gen-docs.mjs`, which generates `docs/skills/` from each `SKILL.md`, with a `--check` mode.
 - `LICENSE` (MIT), `CONTRIBUTING.md`, this changelog, and `examples/ship-transcript.md`.

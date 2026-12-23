@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Merged upstream PR https://github.com/tauri-apps/tauri/pull/16120, used as a clean diff (see ../README.md).
+# Merged upstream PR https://github.com/tauri-apps/tauri/pull/16120, used as a clean diff (MIT or Apache-2.0, see ../LICENSES/).
 set -e
 cat > branch.diff <<'QODO_BENCH_DIFF_END'
 diff --git a/.changes/cli-cargo-toml-version-value.md b/.changes/cli-cargo-toml-version-value.md
