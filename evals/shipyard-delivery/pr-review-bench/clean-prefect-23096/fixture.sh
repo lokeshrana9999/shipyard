@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Merged upstream PR https://github.com/PrefectHQ/prefect/pull/23096, used as a clean diff (see ../README.md).
+# Merged upstream PR https://github.com/PrefectHQ/prefect/pull/23096, used as a clean diff (Apache-2.0, see ../LICENSES/).
 set -e
 cat > branch.diff <<'QODO_BENCH_DIFF_END'
 diff --git a/ui-v2/src/components/variables/data-table/cells.test.tsx b/ui-v2/src/components/variables/data-table/cells.test.tsx

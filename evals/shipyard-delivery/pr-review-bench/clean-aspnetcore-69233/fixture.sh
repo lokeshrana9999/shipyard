@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Merged upstream PR https://github.com/dotnet/aspnetcore/pull/69233, used as a clean diff (see ../README.md).
+# Merged upstream PR https://github.com/dotnet/aspnetcore/pull/69233, used as a clean diff (MIT, see ../LICENSES/).
 set -e
 cat > branch.diff <<'QODO_BENCH_DIFF_END'
 diff --git a/src/Middleware/OutputCaching/src/OutputCacheKeyProvider.cs b/src/Middleware/OutputCaching/src/OutputCacheKeyProvider.cs

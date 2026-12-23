@@ -111,6 +111,6 @@ Each skill reads an optional settings file at `.claude/shipyard/<skill>.md` in y
 
 ## Contributing and license
 
-[CONTRIBUTING.md](CONTRIBUTING.md) has the repo layout and the rules for changing a skill; [CHANGELOG.md](CHANGELOG.md) lists what changed between versions.
+[CONTRIBUTING.md](CONTRIBUTING.md) has the repo layout and the rules for changing a skill; [CHANGELOG.md](CHANGELOG.md) lists what changed between versions. Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
 
 MIT, see [LICENSE](LICENSE). The eval fixtures under `evals/shipyard-delivery/pr-review-bench/` include diffs from other projects under their own licenses, listed in [its README](evals/shipyard-delivery/pr-review-bench/README.md#license-and-attribution).

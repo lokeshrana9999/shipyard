@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Qodo PR-Review-Bench https://github.com/agentic-review-benchmarks/aspnetcore/pull/7 (MIT, see ../README.md).
+# Qodo PR-Review-Bench https://github.com/agentic-review-benchmarks/aspnetcore/pull/7 (MIT, see ../LICENSES/).
 set -e
 cat > branch.diff <<'QODO_BENCH_DIFF_END'
 diff --git a/src/Components/Web.JS/src/Rendering/JSRootComponents.ts b/src/Components/Web.JS/src/Rendering/JSRootComponents.ts

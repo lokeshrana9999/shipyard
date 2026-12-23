@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Qodo PR-Review-Bench https://github.com/agentic-review-benchmarks/tauri/pull/13 (MIT, see ../README.md).
+# Qodo PR-Review-Bench https://github.com/agentic-review-benchmarks/tauri/pull/13 (MIT or Apache-2.0, see ../LICENSES/).
 set -e
 cat > branch.diff <<'QODO_BENCH_DIFF_END'
 diff --git a/.changes/docsrs.md b/.changes/docsrs.md

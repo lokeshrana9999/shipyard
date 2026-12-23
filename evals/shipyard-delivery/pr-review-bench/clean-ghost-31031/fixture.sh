@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Merged upstream PR https://github.com/TryGhost/Ghost/pull/31031, used as a clean diff (see ../README.md).
+# Merged upstream PR https://github.com/TryGhost/Ghost/pull/31031, used as a clean diff (MIT, see ../LICENSES/).
 set -e
 cat > branch.diff <<'QODO_BENCH_DIFF_END'
 diff --git a/ghost/core/core/server/models/post.js b/ghost/core/core/server/models/post.js

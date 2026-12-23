@@ -61,7 +61,7 @@ Known result: live-verify `boots-and-verifies` (2026-09-28) scores 1.00 in both 
 
 ## pr-review-bench
 
-`evals/shipyard-delivery/pr-review-bench/` holds 12 injected-bug pull requests and 4 clean ones from Qodo's PR-Review-Bench, graded on whether `pr-review` finds each known bug near its line and raises no bugs on the clean diffs. It's a smoke test at one run per case, not a benchmark score. How to run it, how it's graded, its caveats, and the upstream licenses are in [its README](../evals/shipyard-delivery/pr-review-bench/README.md).
+`evals/shipyard-delivery/pr-review-bench/` holds 12 injected-bug pull requests from Qodo's PR-Review-Bench and 4 clean upstream pull requests picked by hand, graded on whether `pr-review` finds each known bug near its line and raises no bugs on the clean diffs. It's a smoke test at one run per case, not a benchmark score. How to run it, how it's graded, its caveats, and the upstream licenses are in [its README](../evals/shipyard-delivery/pr-review-bench/README.md).
 
 ## platform config
 
