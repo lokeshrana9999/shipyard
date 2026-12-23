@@ -4,6 +4,10 @@ Notable changes to the shipyard pack, in the [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+
+- `CODE_OF_CONDUCT.md`: Contributor Covenant 2.1, linked from the README.
+
 ### Fixed
 
 - `pr-review-bench`: ships the full upstream license texts for the code it copies from Ghost, aspnetcore, Prefect and tauri in `LICENSES/`, names the right license in every fixture, and credits only the 12 injected-bug cases to Qodo.
