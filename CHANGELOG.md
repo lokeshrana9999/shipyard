@@ -11,6 +11,7 @@ Notable changes to the shipyard pack, in the [Keep a Changelog](https://keepacha
 ### Fixed
 
 - `pr-review-bench`: ships the full upstream license texts for the code it copies from Ghost, aspnetcore, Prefect and tauri in `LICENSES/`, names the right license in every fixture, and credits only the 12 injected-bug cases to Qodo.
+- README: says fifteen skills, matching the table and the plugin; it still said fourteen after `reframe` was added.
 
 ## [0.4.2] - 2026-12-12
 
