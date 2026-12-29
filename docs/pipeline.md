@@ -18,6 +18,8 @@ A change moves through nine stages, 0 to 8, each run by one skill or by your age
 
 `<branch>` in a file name is the branch name with `/` replaced by `-`: `feat/x` writes `plans/feat-x.md` and `reports/live-verify-feat-x.md`.
 
+Optional [discovery and review skills](../README.md#discovery-and-review) can inform a decision at any stage. Use `reference-study` to interpret examples, `experiment-design` to plan a trial, `visual-first` to preview a choice, `visual-critique` to review an artifact, `architecture-reset` to compare structural options, or `project-learning` to recover earlier decisions. Their handoffs suggest one next action. They do not advance `ship` or replace approval, verification or review evidence.
+
 Side skills, usable at any stage: `flow-diagram` draws for any written artifact (plans, PR descriptions, issues, docs; Mermaid for pages that render it, ASCII for terminals and editors) and reuses or updates the plan's diagram when it is the same flow; `eval-loop` runs grader rounds on a frozen grader set when the change is prompt, skill, or instruction text; `runner-creation` builds a scheduled headless runner, entering through `grill-plan` and handing off to verify live, then land; `build-workflow` runs the remaining stages as one multi-agent run; `skill-auditor` scores `SKILL.md` files; and in Claude Code the `signal` output style (answer first, one next step, progress markers), picked in Claude Code's settings.
 
 Some stages need tools beyond the agent itself. `pr-review` reads pull requests and `pr-description` creates or updates them, and `land` merges, all through your code host's CLI or API, signed in. `live-verify` in browser mode needs a browser the agent can drive. Each skill says what it needs when it's missing.

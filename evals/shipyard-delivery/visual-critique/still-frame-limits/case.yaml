@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: still-frame-limits
+description: A still can show clipping and preserve a deliberate departure while leaving motion blocked.
+tags: [visual-critique]
+context:
+  scaffold_script: fixture.sh

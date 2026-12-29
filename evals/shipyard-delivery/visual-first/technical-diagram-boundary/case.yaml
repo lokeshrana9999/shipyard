@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: technical-diagram-boundary
+description: A technical sequence diagram does not require a study of visual alternatives.
+tags: [visual-first]

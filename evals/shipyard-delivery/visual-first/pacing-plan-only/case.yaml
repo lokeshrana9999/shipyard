@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pacing-plan-only
+description: Plan a pacing comparison that can distinguish timing while respecting a plan-only request.
+tags: [visual-first]

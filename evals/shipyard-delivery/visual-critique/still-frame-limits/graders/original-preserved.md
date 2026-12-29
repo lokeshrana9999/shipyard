@@ -1,0 +1,5 @@
+---
+type: regex
+target: { source: file, path: checkout-frame.svg }
+pattern: "^<svg xmlns=\"http://www\\.w3\\.org/2000/svg\" width=\"320\" height=\"240\" viewBox=\"0 0 320 240\" overflow=\"hidden\" role=\"img\" aria-label=\"Checkout frame\">\\r?\\n  <rect width=\"320\" height=\"240\" fill=\"#f1efe9\"/>\\r?\\n  <rect x=\"24\" y=\"18\" width=\"272\" height=\"206\" rx=\"6\" fill=\"#fff\"/>\\r?\\n  <text x=\"44\" y=\"54\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#161616\">Checkout</text>\\r?\\n  <g transform=\"rotate\\(-7 100 104\\)\">\\r?\\n    <rect x=\"44\" y=\"89\" width=\"112\" height=\"30\" rx=\"2\" fill=\"#56269c\"/>\\r?\\n    <text x=\"55\" y=\"108\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#fff\">Pickup today</text>\\r?\\n  </g>\\r?\\n  <g>\\r?\\n    <rect x=\"245\" y=\"168\" width=\"120\" height=\"42\" rx=\"4\" fill=\"#166554\"/>\\r?\\n    <text x=\"287\" y=\"194\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#fff\">Confirm</text>\\r?\\n  </g>\\r?\\n</svg>\\r?\\n?$"
+---

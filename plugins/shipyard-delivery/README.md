@@ -2,6 +2,8 @@
 
 `shipyard-delivery` is the plugin in the [shipyard](https://github.com/lokeshrana9999/shipyard) marketplace. It takes a code change from question to merged pull request in nine stages: explain, plan, test design, implement, verify live, review, describe, land, and demo, gated on evidence files (the plan's approval line, a verify report bound to the commit, a land report). Say "ship this" (or run `/shipyard-delivery:ship`) and the `ship` skill reads your branch, names the stage it is at, and names the one stage that comes next. Every stage skill ends with a `next:` line, so you always know what to run after it.
 
+Six optional discovery and review skills also work independently of Git and the delivery stages. Start with the decision you need to make.
+
 ## Skills
 
 | Skill | What it does |
@@ -21,6 +23,12 @@
 | `flow-diagram` | Draws flowcharts, sequence, and state diagrams in Mermaid or ASCII, whichever the destination renders, for plans, PR descriptions, issues, and docs. |
 | `skill-auditor` | Audits `SKILL.md` files and writes a scored report with concrete fixes. |
 | `reframe` | Teaches the expert terms for what you're building, borrows terms from neighboring fields, and rewrites your description with them. Adapted from [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/main/pstack) `/reframe` (MIT). You start it. |
+| `reference-study` | Traces observations to sources and identifies which findings transfer to your decision. |
+| `experiment-design` | Designs a small trial with a baseline, limits and actions for each possible result. |
+| `visual-first` | Shows comparable studies and records which features you choose. |
+| `visual-critique` | Locates visible problems, distinguishes risk from preference and suggests how to recheck fixes. |
+| `architecture-reset` | Compares keeping, repairing and replacing an approach, including transition costs. |
+| `project-learning` | Reconstructs decisions and turns outcomes into conditional lessons for future work. |
 
 "You start it" means the skill sets `disable-model-invocation`, so Claude won't run it on its own; run it as `/shipyard-delivery:<skill>`.
 
