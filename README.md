@@ -2,7 +2,7 @@
 
 # shipyard
 
-shipyard is a set of fifteen agent skills that take a code change from question to merged pull request in nine stages, with a `ship` skill that tells you which stage your branch is at and what comes next. It is for developers who use a coding agent and want each step of a change (plan, tests, live check, review, PR description) done the same way every time.
+Shipyard provides 21 agent skills for discovery, review and software delivery. Its nine-stage delivery workflow takes a code change from question to merged pull request. Ask `ship` where your branch stands and what comes next.
 
 What you get:
 
@@ -22,7 +22,7 @@ claude plugin marketplace add lokeshrana9999/shipyard
 claude plugin install shipyard-delivery@shipyard
 ```
 
-The first command adds this repo as a marketplace named `shipyard`. The second installs the `shipyard-delivery` plugin at user scope (add `-s project` to it for one project): the fifteen skills, four [helper agents](docs/helper-agents.md) that `pr-review` and `build-workflow` start as subagents, and the `signal` output style (answer first, one next step), which you pick in Claude Code's settings. Update with `claude plugin update shipyard-delivery@shipyard`; remove with `claude plugin uninstall shipyard-delivery@shipyard`. Before 0.2.0 the plugin was named `delivery`; if you installed it then, see the migration note in [CHANGELOG.md](CHANGELOG.md#020---2026-09-28).
+The first command adds this repo as a marketplace named `shipyard`. The second installs the `shipyard-delivery` plugin at user scope (add `-s project` to it for one project): the 21 skills, four [helper agents](docs/helper-agents.md) that `pr-review` and `build-workflow` start as subagents, and the `signal` output style (answer first, one next step), which you pick in Claude Code's settings. Update with `claude plugin update shipyard-delivery@shipyard`; remove with `claude plugin uninstall shipyard-delivery@shipyard`. Before 0.2.0 the plugin was named `delivery`; if you installed it then, see the migration note in [CHANGELOG.md](CHANGELOG.md#020---2026-09-28).
 
 ### Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode, and others
 
@@ -92,8 +92,24 @@ The stage-to-skill table, the routing rules, each skill's handoff, and how `pr-r
 | `flow-diagram` | any written artifact: plans, PR descriptions, issues, docs | Draws flowcharts, sequence, and state diagrams in the syntax the destination renders, reusing the plan's diagram when it's the same flow | you or the agent |
 | `skill-auditor` | any | Audits `SKILL.md` files and writes a scored report with fixes | you or the agent |
 | `reframe` | before plan, when you can't name what you're building | Teaches 8 to 12 expert terms for your problem with checked links, borrows terms from neighboring fields, and rewrites your description with them; adapted from Lauren Tan's pstack (MIT) | you only |
+| `reference-study` | when comparing precedents | Traces observations to sources and identifies which findings transfer to your decision | you or the agent |
+| `experiment-design` | before committing to an approach | Designs a small trial with a baseline, limits and actions for each possible result | you or the agent |
+| `visual-first` | before choosing a visual direction | Shows comparable studies and records which features you choose | you or the agent |
+| `visual-critique` | when inspecting an artifact | Locates visible problems, distinguishes risk from preference and suggests how to recheck fixes | you or the agent |
+| `architecture-reset` | when reconsidering a design | Compares keeping, repairing and replacing an approach, including transition costs | you or the agent |
+| `project-learning` | at a milestone or before related work | Reconstructs decisions and turns outcomes into conditional lessons for future work | you or the agent |
 
 "You only" means the skill sets `disable-model-invocation`, so Claude Code won't start it on its own; run it as `/shipyard-delivery:<skill>`. In other agents, ask for it by name ("run pr-review against main"); Codex also takes `$<skill>` and Cursor `/<skill>`. Arguments for each skill are in [docs/skills/](docs/skills/README.md).
+
+## Discovery and review
+
+Use any of the six discovery skills on its own, even outside a Git repository. They leave the nine delivery stages unchanged. For example, when redesigning a timetable you could ask:
+
+- ?Use `reference-study` to compare these examples. Which patterns depend on having a large display??
+- ?Use `visual-first` to show two pocket versions with the same departures.? Once you have a proof, try `visual-critique` to check the reading order at actual size.
+- ?Use `experiment-design` to plan how we could tell which version helps readers find the last train. Don't run it yet.?
+
+If the format itself is in doubt, `architecture-reset` compares a targeted fix with changing the format. At the next edition, `project-learning` can recover the choices and check which lessons still apply. These recommendations do not approve a plan or authorize delivery.
 
 ## Configuration
 

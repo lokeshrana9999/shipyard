@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: settled-edit-boundary
+description: A direct copy correction does not require an independent visual review.
+tags: [visual-critique]
+context:
+  scaffold_script: fixture.sh

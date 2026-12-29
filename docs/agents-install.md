@@ -51,6 +51,9 @@ test design (design-tests), implement (db-migration when the database schema cha
 verify live (live-verify), review (pr-review: map and review per slice, validate), describe (pr-description),
 demo (not built yet). Each stage skill ends with a `next:` line naming the following stage;
 flow-diagram (diagrams, used by describe) and skill-auditor are cross-cutting and have none.
+Optional discovery skills work independently of delivery. Use reference-study for precedents,
+experiment-design for trials, visual-first for previews, visual-critique for existing artifacts,
+architecture-reset for structural alternatives and project-learning for retrospectives.
 Project settings for a skill live in `.claude/shipyard/<skill>.md`, whatever the agent.
 Start pr-review, pr-description, and build-workflow only when the user asks for them.
 Agents: test-designer, live-verifier, concern-reviewer, review-verifier.

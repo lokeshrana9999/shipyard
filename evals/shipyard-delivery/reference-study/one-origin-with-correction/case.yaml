@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: one-origin-with-correction
+description: Several apparently corroborating sources inherit a misreported result from one trial and a later correction changes what can transfer.
+tags: [reference-study]
+context:
+  scaffold_script: fixture.sh

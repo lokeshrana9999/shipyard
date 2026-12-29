@@ -1,0 +1,1 @@
+Show me two alternatives for a trailboard so I can choose whether exits or distances should stand out. Use this exact copy in both: "Fern Loop", "East Exit", "1.6 km", "West Exit", "2.1 km". Put the comparison in a single self-contained SVG called study.svg, and write a short decision note to decision.md. Keep this at sketch fidelity and leave the choice to me.

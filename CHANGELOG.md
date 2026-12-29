@@ -6,12 +6,13 @@ Notable changes to the shipyard pack, in the [Keep a Changelog](https://keepacha
 
 ### Added
 
+- Six optional discovery and review skills with project settings and evaluation cases. Use `reference-study` and `experiment-design` to investigate a choice, `visual-first` and `visual-critique` to inspect alternatives, and `architecture-reset` and `project-learning` to reconsider decisions and carry lessons forward.
 - `CODE_OF_CONDUCT.md`: Contributor Covenant 2.1, linked from the README.
 
 ### Fixed
 
 - `pr-review-bench`: ships the full upstream license texts for the code it copies from Ghost, aspnetcore, Prefect and tauri in `LICENSES/`, names the right license in every fixture, and credits only the 12 injected-bug cases to Qodo.
-- README: says fifteen skills, matching the table and the plugin; it still said fourteen after `reframe` was added.
+- README: corrected the skill count after `reframe` was added.
 
 ## [0.4.2] - 2026-12-12
 

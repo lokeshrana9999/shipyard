@@ -1,0 +1,1 @@
+Before we film, help me decide whether the opening rhythm should linger on the doorway or cut straight to the interior. Same footage and same total runtime either way. Write only the comparison plan to plan.md. Do not make a clip or mockup.

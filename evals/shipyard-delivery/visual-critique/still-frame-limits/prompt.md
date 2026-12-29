@@ -1,0 +1,1 @@
+What feels off in checkout-frame.svg? It is the only frame I have. I'm worried about both button clipping and whether the panel slides in smoothly. Write your review to critique.md and leave the frame alone.

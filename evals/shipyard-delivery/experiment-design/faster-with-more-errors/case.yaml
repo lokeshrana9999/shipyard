@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: faster-with-more-errors
+description: A plan-only pilot must preserve the speed-versus-error tradeoff and account for invalid or inconclusive results within the project's constraints.
+tags: [experiment-design]
+context:
+  scaffold_script: fixture.sh
